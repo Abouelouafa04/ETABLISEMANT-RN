@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - ISTA Roches Noires</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+
+    <div class="roches-noires-banner">
+        ISTA ROCHES NOIRES
+    </div> 
+
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="PHOTOS ET RN/Logo Ofppt.jpg" alt="Logo OFPPT" width="65" height="31">
+        </a>
+
+        <div class="bi bi-list" id="menu-icon"></div>
+            
+        <ul class="navbar">
+            <li class="dropdown-parent">
+                <a href="#"><i class='bx bx-user'></i> Stagiaires & Support</a>
+                <ul class="dropdown">
+                    <li><a href="st.html"><i class='bx bx-list-ul'></i> Listes/Résultats</a></li>
+                    <li><a href="emploi.html"><i class='bx bx-briefcase'></i> L'Emploi</a></li>
+                    <li><a href="calandrer.html"><i class='bx bx-calendar'></i> Calendrier des Vacances</a></li>
+                    <li><a href="gide.html"><i class='bx bx-book'></i> Guide</a></li>
+                    <li><a href="règlement.html"><i class='bx bx-notepad'></i> Règlement Intérieur</a></li>
+                    <li><a href="faq.html"><i class='bx bx-help-circle'></i> FAQ</a></li>
+                </ul>
+            </li>
+            <li class="dropdown-parent">
+                <a href="#"><i class='bx bx-group'></i> Équipe</a>
+                <ul class="dropdown">
+                    <li><a href="gestion.html"><i class='bx bx-user-circle'></i> Directeur & Gestion</a></li>
+                    <li><a href="cad.html"><i class='bx bx-chip'></i> CAD</a></li>
+                </ul>
+            </li>
+            <li class="dropdown-parent">
+                <a href="news.html"><i class='bx bx-news'></i> Annonces</a>
+            </li>
+            <li><a href="contactez-nous.html"><i class='bx bx-phone'></i> Contactez-Nous</a></li>
+        </ul>
+
+        <div class="language-switcher">
+            <button>FR</button>
+            <button>AR</button>
+        </div>
+    </header>
+
+
+    <section class="faq-section">
+        <div class="faq-title">
+            <h1><i class='bx bx-help-circle'></i> Foire Aux Questions</h1>
+        </div>
+    </section>
+
+    <div class="faq-search-count" id="searchCount"></div>
+    <div class="no-results" id="noResults">
+        <i class='bx bx-search-alt' style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+        <h3>Aucun résultat trouvé</h3>
+        <p>Essayez d'autres termes de recherche ou parcourez toutes les questions ci-dessous.</p>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-items" id="faqItems">
+            <div class="faq-item" data-search="buts objectifs formation professionnelle développement compétences connaissances employabilité productivité entrepreneuriat">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <h3><i class='bx bx-target-lock'></i> Quels sont les buts et les objectifs de la formation professionnelle ?</h3>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>
+                        <strong>1. Développer les compétences</strong> - Acquisition de compétences techniques spécifiques<br>
+                        <strong>2. Acquérir des connaissances théoriques</strong> - Maîtrise des fondamentaux du métier<br>
+                        <strong>3. Améliorer l'employabilité</strong> - Préparation au marché du travail<br>
+                        <strong>4. Développer des compétences pratiques</strong> - Mise en situation professionnelle<br>
+                        <strong>5. Augmenter la productivité</strong> - Optimisation des performances<br>
+                        <strong>6. Améliorer les compétences sociales</strong> - Communication et travail d'équipe<br>
+                        <strong>7. Promouvoir la mobilité sociale</strong> - Évolution professionnelle<br>
+                        <strong>8. Développer l'esprit d'initiative et d'entrepreneuriat</strong> - Innovation et création
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-search="opportunités professionnelles débouchés emploi carrière métiers secteurs">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <h3><i class='bx bx-briefcase-alt'></i> Quelles sont les opportunités professionnelles offertes après la formation ?</h3>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Les opportunités professionnelles après une formation professionnelle sont diversifiées et dépendent de votre spécialité :</p>
+                    <p><strong>📊 Secteurs porteurs :</strong><br>
+                    • Technologies de l'information et numérique<br>
+                    • Santé et paramédical<br>
+                    • Bâtiment et construction<br>
+                    • Énergie et environnement<br>
+                    • Transport et logistique<br>
+                    • Commerce et marketing</p>
+                    
+                    <p><strong>🎯 Types de postes :</strong><br>
+                    • Technicien spécialisé<br>
+                    • Assistant technique<br>
+                    • Chef d'équipe<br>
+                    • Contrôleur qualité<br>
+                    • Technico-commercial</p>
+                    
+                    <p><strong>🚀 Évolutions possibles :</strong><br>
+                    • Poursuite d'études en licence professionnelle<br>
+                    • Formation continue<br>
+                    • Certification supplémentaire<br>
+                    • Création d'entreprise</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-search="améliorer compétences connaissances professionnelles développement personnel formation continue">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <h3><i class='bx bx-trending-up'></i> Comment améliorer mes compétences et mes connaissances professionnelles ?</h3>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p><strong>🎯 Stratégies d'amélioration continue :</strong></p>
+                    <p><strong>1. Formation continue :</strong><br>
+                    • Cours en ligne et MOOCs<br>
+                    • Ateliers et séminaires<br>
+                    • Certifications professionnelles<br>
+                    • Formation en entreprise</p>
+                    
+                    <p><strong>2. Expérience pratique :</strong><br>
+                    • Stages et alternance<br>
+                    • Projets personnels<br>
+                    • Benevolat professionnel<br>
+                    • Missions variées</p>
+                    
+                    <p><strong>3. Réseautage :</strong><br>
+                    • Participation à des événements<br>
+                    • Groupes professionnels<br>
+                    • Mentorat<br>
+                    • Échanges avec des experts</p>
+                    
+                    <p><strong>4. Auto-évaluation :</strong><br>
+                    • Bilan de compétences<br>
+                    • Feedback régulier<br>
+                    • Veille technologique<br>
+                    • Plan de développement personnel</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-search="programmes bourses études étranger international france europe canada usa">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <h3><i class='bx bx-globe'></i> Quels sont les programmes et les bourses d'études disponibles pour étudier à l'étranger ?</h3>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p><strong>🌍 Programmes internationaux de mobilité :</strong></p>
+                    
+                    <p><strong>🇫🇷 France :</strong><br>
+                    • Bourses du gouvernement français (Ministère des Affaires étrangères)<br>
+                    • Programme Eiffel d'excellence<br>
+                    • Bourses des régions françaises<br>
+                    • Programmes universitaires spécifiques</p>
+                    
+                    <p><strong>🇪🇺 Europe :</strong><br>
+                    • Programme Erasmus+ (Union Européenne)<br>
+                    • Bourses du Conseil de l'Europe<br>
+                    • Programmes de mobilité inter-universités<br>
+                    • Bourses des pays membres de l'UE</p>
+                    
+                    <p><strong>🇨🇦 Canada :</strong><br>
+                    • Bourses d'excellence du gouvernement canadien<br>
+                    • Programme Emerging Leaders in the Americas<br>
+                    • Bourses des provinces canadiennes<br>
+                    • Programmes universitaires canadiens</p>
+                    
+                    <p><strong>🇺🇸 États-Unis :</strong><br>
+                    • Bourses Fulbright<br>
+                    • Programme Hubert Humphrey<br>
+                    • Bourses des universités américaines<br>
+                    • Échanges culturels et académiques</p>
+                    
+                    <p><strong>🌏 Autres destinations :</strong><br>
+                    • Bourses du gouvernement chinois<br>
+                    • Programmes japonais (MEXT)<br>
+                    • Bourses australiennes<br>
+                    • Programmes de coopération internationale</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-search="clubs associations activités extrascolaires sport culture loisirs étudiant vie">
+                <div class="faq-question" onclick="toggleAnswer(this)">
+                    <h3><i class='bx bx-party'></i> Quels sont les clubs, les associations et les activités extrascolaires proposés par l'institut ?</h3>
+                    <span class="arrow">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p><strong>🎭 Vie associative et extrascolaire riche et diversifiée :</strong></p>
+                    
+                    <p><strong>🏆 Clubs sportifs :</strong><br>
+                    • Football et futsal<br>
+                    • Basketball et volleyball<br>
+                    • Yoga et fitness<br>
+                    • Arts martiaux<br>
+                    • Athlétisme<br>
+                    • Natation</p>
+                    
+                    <p><strong>🎨 Clubs culturels :</strong><br>
+                    • Théâtre et improvisation<br>
+                    • Musique et chorale<br>
+                    • Photographie et vidéo<br>
+                    • Danse traditionnelle et moderne<br>
+                    • Ciné-club<br>
+                    • Littérature et écriture</p>
+                    
+                    <p><strong>🔬 Clubs scientifiques :</strong><br>
+                    • Robotique et programmation<br>
+                    • Club environnement et développement durable<br>
+                    • Club innovation technologique<br>
+                    • Club scientifique interdisciplinaire<br>
+                    • Club mathématiques avancées</p>
+                    
+                    <p><strong>👥 Associations étudiantes :</strong><br>
+                    • Bureau des Étudiants (BDE)<br>
+                    • Enactus (entrepreneuriat social)<br>
+                    • Junior Entreprise<br>
+                    • Association humanitaire<br>
+                    • Club débat et éloquence</p>
+                    
+                    <p><strong>🎯 Développement personnel :</strong><br>
+                    • Ateliers d'orientation professionnelle<br>
+                    • Formation au leadership<br>
+                    • Gestion de projets étudiants<br>
+                    • Préparation aux concours<br>
+                    • Coaching personnel et professionnel</p>
+                </div>
+            </div>
+        </div>
+        
+        <img src="PHOTOS ET RN/漫画オープンブックのアイコンを読んで辞書を開いて本を開くイラスト画像とPNGフリー素材透過の無料ダウンロード - Pngtree.jpeg" 
+             alt="Illustration FAQ - Livre ouvert représentant la connaissance" class="faq-image">
+    </div>
+
+    
+    <footer>            
+        <div class="footer-container">
+            <div class="footer-section about">
+                <img src="PHOTOS ET RN/Logo Ofppt.jpg" alt="Logo OFPPT" class="footer-logo">
+                <p class="about-text">Notre mission est de vous aider à atteindre vos objectifs professionnels grâce à une formation de qualité et un accompagnement personnalisé.</p>
+            </div>
+
+            <div class="footer-section quick-links">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html"><i class='bx bx-chevron-right'></i> Accueil</a></li>
+                    <li><a href="st.html"><i class='bx bx-chevron-right'></i> Stagiaires & Support</a></li>
+                    <li><a href="gestion.html"><i class='bx bx-chevron-right'></i> Équipe</a></li>
+                    <li><a href="news.html"><i class='bx bx-chevron-right'></i> Annonces</a></li>
+                    <li><a href="contactez-nous.html"><i class='bx bx-chevron-right'></i> Contactez-Nous</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section support">
+                <h3>Coordonnées</h3>
+                <p><i class='bx bx-envelope'></i> Email: support@istarochesnoires.com</p>
+                <p><i class='bx bx-phone'></i> Tél: +212 5XX-XXXXXX</p>
+                <p><i class='bx bx-map'></i> Adresse: Roches Noires, Casablanca</p>
+            </div>
+
+            <div class="footer-section contact">
+                <h3>Réseaux Sociaux</h3>
+                <ul>
+                    <li><a href="#" target="_blank"><i class='bx bxl-instagram'></i> Instagram</a></li>
+                    <li><a href="#" target="_blank"><i class='bx bxl-linkedin'></i> LinkedIn</a></li>
+                    <li><a href="#" target="_blank"><i class='bx bxl-facebook'></i> Facebook</a></li>
+                    <li><a href="#" target="_blank"><i class='bx bxl-whatsapp'></i> WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>Copyright © 2024 ISTA Roches Noires. Tous droits réservés.</span>
+        </div>
+    </footer>
+
+    <script src="faq.js"></script>
+</body>
+</html>

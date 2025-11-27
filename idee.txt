@@ -1,0 +1,48 @@
+##COMPOSANT DE SITE##
+                                                                  INSPERATION:  ISTA NTIC SM / NTIC Rabat / OFPPT                                                                
+Stagiaires & Support:
+                    L'Emploi
+                    Listes Groupes Stagiaires
+                    Calandrer des Vacances
+                    MyWay
+                    Altisia
+                    Stage(Trouver un Stage)
+       
+                    Les Cours Info OFPPT
+                    Calendrier des EFM
+                    Résultats Fin Année
+                    Règlement Interieur
+                    ✔ الأسئلة الشائعة (FAQ) – للإجابة عن التساؤلات المتكررة للطلاب الجدد
+
+Equipe:            
+                    Le Directeur avec Les Formateurs
+                    CAD
+
+Contactez-Nous:   
+                    Maps (Contactez-Nous)
+                    Social Media Links
+
+
+
+Les Histoire (Home)
+Les Club (Les Activités Parascolaires )
+Bources(Annoncements)
+
+
+
+
+COTE TECNIQUE:
+-Animation au debut
+-change du langue
+-🔍شريط البحث
+-Responsives dans toutes les machines
+-Portfolio
+
+
+-NavBar:
+        Home
+        Stagiaires & Support 
+        Equipe
+        News & Annoncements *Search* (page Instagram)
+        Events & Les Activités Parascolaires *Search* (page Instagram)
+        Contactez-Nous

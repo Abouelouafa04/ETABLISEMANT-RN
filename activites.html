@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+                /* CSS Reset et styles de base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+::-webkit-scrollbar {
+    width: 0.5rem;
+    background: whitesmoke;
+}
+
+
+
+::-webkit-scrollbar-thumb {
+    width: 0.5rem;
+    background: #0096ff;
+    border-radius: 5rem;
+}
+
+
+
+.roches-noires-banner {
+    background-color: #004080;
+    text-align: center;
+    font-size: 20px; 
+    font-weight: bold; 
+    color: white;
+    text-transform: uppercase; 
+    margin-bottom: 10px; 
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+
+
+/* Header Styling */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: white;
+    box-shadow: 0 2px 0px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navbar Styling */
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar > li {
+    position: relative;
+}
+
+.navbar > li > a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+.navbar > li > a:hover {
+    color: #007bff;
+}
+
+/* Dropdown Styling */
+.dropdown {
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: none;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.dropdown > li {
+    padding: 5px 20px;
+}
+
+.dropdown > li > a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown > li > a:hover {
+    background-color: #f1f1f1;
+}
+
+.navbar > li:hover .dropdown {
+    display: block;
+}
+
+/* Language Switcher */
+.language-switcher {
+    display: flex;
+    gap: 10px;
+}
+
+.language-switcher button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.language-switcher button:hover {
+    background-color: #0056b3;
+}
+
+/* Mobile Menu Icon */
+#menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+
+        
+        body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.news-section {
+      font-family: 'Arial', sans-serif;
+  margin: 0;
+  background-color: #fff;
+  color: #1c1c1c;
+  background-color: #cce5f0;
+  padding: 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-header h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.view-all {
+  background-color: #0d2b4d;
+  color: #fff;
+  padding: 8px 15px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.view-all:hover {
+  background-color: #123a68;
+}
+
+.news-slider {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 15px 0;
+  scrollbar-width: thin;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 4px;
+  flex: 0 0 250px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px 4px 0 0;
+}
+
+.news-card h3 {
+  font-size: 0.95rem;
+  padding: 10px;
+}
+
+/* ==== Section Videos ==== */
+.videos-section {
+  padding: 30px 20px;
+}
+
+.videos-section h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 180px;
+}
+
+.video-card p {
+  font-size: 0.9rem;
+  padding: 10px;
+}
+
+
+
+
+
+  /* Footer Section */
+
+footer {
+    background-color: white;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 10%;
+    border-top: 5px solid #007BFF;
+  }
+  
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 30px;
+}
+
+.footer-section {
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+  
+  .footer-section h3 {
+    color: #007BFF;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+  }
+
+  .footer-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background: #007BFF;
+}
+
+
+  
+  .footer-section p, .footer-section ul {
+    font-size: 15px;
+    color: black;
+  }
+  
+  .footer-section ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-section a {
+    color: black;
+    font-size: 17px;
+    text-decoration: none;
+    transition: color 0.5s;
+  }
+  
+  .footer-section a:hover {
+    color: #3498db;
+    box-shadow: rgba(0, 0, 0, 0.12);
+  }
+  
+  .icon-email::before {
+    content: "\2709"; 
+    margin-right: 8px;
+  }
+  
+  .icon-phone::before {
+    content: "\260E";
+    margin-right: 8px;
+  }
+  
+  .icon-services::before {
+    content: "\1F4BB"; 
+    margin-right: 8px;
+  }
+  
+
+  .footer-logo {
+    width: 50px;
+    margin-bottom: 10px;
+  }
+  
+  .about-text {
+    font-size: 12px;
+    color: black;
+  }
+
+
+  .footer-bottom {
+    color: black;
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid black;
+    width: 70%; 
+    margin: 0 auto; 
+}
+
+
+
+  .social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+
+    </style>
+</head>
+<body>
+
+
+
+
+            <!-- Banner Section -->
+    <div class="roches-noires-banner">
+        ISTA ROCHES NOIRES
+    </div> 
+
+    <!-- Header Section -->
+    <header>
+        
+        <a href="#" class="logo">
+            <img src="PHOTOS ET RN/Logo Ofppt.jpg" alt="Logo OFPPT" width="65" height="31">
+        </a>
+
+        
+        <div class="bi bi-list" id="menu-icon"></div>
+            
+        
+        <ul class="navbar">
+            <li><a href="#">Home</a></li>
+            <li class="dropdown-parent">
+                <a href="#">Stagiares & Support</a>
+                <ul class="dropdown">
+                    <li><a href="#">Listes/Resultats</a></li>
+                    <li><a href="#">L'Emploi</a></li>
+                    <li><a href="#">Calendrier des Vacances</a></li>
+                    <li><a href="#">Guide</a></li>
+                    <li><a href="#">Règlement Intérieur</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </li>
+            <li class="dropdown-parent">
+                <a href="#">Equipe</a>
+                <ul class="dropdown">
+                    <li><a href="#">Directeur & Gestion</a></li>
+                    <li><a href="#">CAD</a></li>
+                </ul>
+            </li>
+            <li class="dropdown-parent">
+                <a href="#">  Annoncements  </a>
+                <ul class="dropdown">
+                    <li><a href="#">Dernières Nouvelles</a></li>
+                    <li><a href="#">Activités Parascolaires</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Contactez-Nous</a></li>
+        </ul>
+
+        
+        <div class="language-switcher">
+            <button>FR</button>
+            <button>AR</button>
+        </div>
+    </header>
+
+<br><br><br>
+
+
+
+    <section class="news-section">
+  <div class="section-header">
+    <h2>Activités Parascolaires</h2>
+    <a href="#" class="view-all">View All</a>
+  </div>
+  <div class="news-slider">
+    <article class="news-card">
+      <img src="img1.jpg" alt="News">
+      <h3>40% in need of social care during the pandemic did not access it</h3>
+    </article>
+    <article class="news-card">
+      <img src="img2.jpg" alt="News">
+      <h3>Swansea University Dylan Thomas Prize shortlist announced</h3>
+    </article>
+    <article class="news-card">
+      <img src="img3.jpg" alt="News">
+      <h3>Education and earning potential hold the key to online dating popularity</h3>
+    </article>
+    <article class="news-card">
+      <img src="img4.jpg" alt="News">
+      <h3>How pupils could benefit from better mental health support</h3>
+    </article>
+  </div>
+</section>
+
+<section class="videos-section">
+  <h2>LATEST VIDEOS</h2>
+  <div class="video-grid">
+    <div class="video-card">
+      <iframe src="" frameborder="0" allowfullscreen></iframe>
+      <p>Copper Bay Bridge - New development in Swansea</p>
+    </div>
+    <div class="video-card">
+      <iframe src="" frameborder="0" allowfullscreen></iframe>
+      <p>Find Your Space</p>
+    </div>
+    <div class="video-card">
+      <iframe src="" frameborder="0" allowfullscreen></iframe>
+      <p>In Conversation with 'It's a Sin's' Russell T Davies and Jill Nalder</p>
+    </div>
+  </div>
+</section>
+
+
+
+    
+    <footer>
+                
+        <div class="footer-container">
+
+          <div class="footer-section about">
+            <img src="PHOTOS ET RN/Logo Ofppt.jpg" alt="Logo" class="footer-logo">
+            <p class="about-text">Notre mission est de vous aider à atteindre vos objectifs professionnels.</p>
+          </div>
+
+          <div class="footer-section quick-links">
+            <h3>Liens Rapides</h3>
+            <ul>
+              <li><a href="#">HOME</a></li>
+              <li><a href="#">Stagiaires & Support</a></li>
+              <li><a href="#">Equipe</a></li>
+              <li><a href="#">Annoncements</a></li>
+              <li><a href="#">Contactez-Nous</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section support">
+            <h3>Coordonnées</h3>
+            <p><i class="icon-email"></i> Email: support@example.com</p>
+            <p><i class="icon-phone"></i> Tel: +212********</p>
+          </div>
+
+          <div class="footer-section contact">
+            <h3>Contactez-Nous</h3>
+            <ul>
+              <li><a href="" target="_blank">INSTAGRAM</a></li>
+              <li><a href="" target="_blank">LINKEDIN</a></li>
+              <li><a href="" target="_blank">FACEBOOK</a></li>
+              <li><a href="" target="_blank">WHATSApp</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>Copyright © All Right Reserved</span>
+          </div>
+
+        <!--<div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>-->
+
+</footer>
+
+
+
+    
+</body>
+</html>
